@@ -15,7 +15,6 @@ An intelligent recommendation engine designed to extract, evaluate, and analyze 
 
 ## Tech Stack
 
-* **Language:** Python
 * **AI & NLP:** LLM / OpenAI API / Prompt Engineering
 * **Backend Framework:** Flask / Fast API / REST APIs
 * **Data Processing & Scraping:** BeautifulSoup / Requests / Pandas
